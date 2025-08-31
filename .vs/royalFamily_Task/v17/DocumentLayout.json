@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|c:\\users\\jessica van heerden\\onedrive - advtech ltd\\bcad 3\\semester 2\\c#\\royalfamily_task\\royalfamily_task\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|solutionrelative:royalfamily_task\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|c:\\users\\jessica van heerden\\onedrive - advtech ltd\\bcad 3\\semester 2\\c#\\royalfamily_task\\royalfamily_task\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|solutionrelative:royalfamily_task\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|c:\\users\\jessica van heerden\\onedrive - advtech ltd\\bcad 3\\semester 2\\c#\\royalfamily_task\\royalfamily_task\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|solutionrelative:royalfamily_task\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|c:\\users\\jessica van heerden\\onedrive - advtech ltd\\bcad 3\\semester 2\\c#\\royalfamily_task\\royalfamily_task\\royalmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70B0F84A-7B25-4362-8E27-6D3FD904513A}|royalFamily_Task\\royalFamily_Task.csproj|solutionrelative:royalfamily_task\\royalmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "royalFamily_Task\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\MainWindow.xaml.cs",
+              "RelativeToolTip": "royalFamily_Task\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywCQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:02:04.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "royalFamily_Task\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\MainWindow.xaml",
+              "RelativeToolTip": "royalFamily_Task\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-31T14:02:07.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "node.cs",
+              "DocumentMoniker": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\node.cs",
+              "RelativeDocumentMoniker": "royalFamily_Task\\node.cs",
+              "ToolTip": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\node.cs",
+              "RelativeToolTip": "royalFamily_Task\\node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:05:53.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "royalMember.cs",
+              "DocumentMoniker": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\royalMember.cs",
+              "RelativeDocumentMoniker": "royalFamily_Task\\royalMember.cs",
+              "ToolTip": "C:\\Users\\Jessica van Heerden\\OneDrive - ADvTECH Ltd\\BCAD 3\\Semester 2\\C#\\royalFamily_Task\\royalFamily_Task\\royalMember.cs",
+              "RelativeToolTip": "royalFamily_Task\\royalMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:03:21.181Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

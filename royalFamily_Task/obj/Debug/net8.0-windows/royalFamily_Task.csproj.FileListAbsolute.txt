@@ -1,0 +1,9 @@
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\royalFamily_Task_MarkupCompile.cache
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\royalFamily_Task.g.resources
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\royalFamily_Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\royalFamily_Task.AssemblyInfoInputs.cache
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\royalFamily_Task.AssemblyInfo.cs
+C:\Users\Jessica van Heerden\OneDrive - ADvTECH Ltd\BCAD 3\Semester 2\C#\royalFamily_Task\royalFamily_Task\obj\Debug\net8.0-windows\royalFamily_Task.csproj.CoreCompileInputs.cache
